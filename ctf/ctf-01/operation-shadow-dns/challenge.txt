@@ -1,0 +1,7 @@
+Title: Operation Shadow DNS
+
+Description:
+A university SOC raised an alert for anomalous activity from a lab subnet. By the time an analyst looked, the session had ended and the machine was powered off, so no host-based forensics are available. Participants receive a day of telemetry from four sensors and must reconstruct the intrusion from network evidence alone: an external SSH brute force, a successful login to a service account, HTTP command-and-control check-ins, and finally data exfiltration hidden inside DNS queries.
+
+Provided file(s):
+- 4d80436d-b95c-45de-926c-19a91633a4ee.pcap

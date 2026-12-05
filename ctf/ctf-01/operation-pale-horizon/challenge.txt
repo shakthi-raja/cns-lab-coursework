@@ -1,0 +1,7 @@
+Title: Operation Pale Horizon
+
+Description:
+Investigate the provided security logs to identify the compromised workstation, trace the attacker’s activity, and uncover the data exfiltration technique used to recover the hidden flag. Flag Format: isfcr{...}
+
+Provided file(s):
+- 2e07586e-622a-42a2-8b52-ced27725f8e2.pcap

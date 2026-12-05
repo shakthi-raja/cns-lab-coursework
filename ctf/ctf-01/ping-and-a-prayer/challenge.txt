@@ -1,0 +1,7 @@
+Title: Ping and a Prayer
+
+Description:
+One of our machines keeps pinging a server out on the internet. Over and over. Ping is harmless... right? We captured its traffic. Figure out what it is really sending. Flag format: isfcr{...}
+
+Provided file(s):
+- 7845b9b1-d733-47b4-9573-3abb01e33bf1.pcap

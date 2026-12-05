@@ -1,0 +1,7 @@
+Title: Dead Air
+
+Description:
+Analyze the provided network telemetry to identify the compromised workstation, trace its external communication, and recover the hidden message concealed within the timing of the network activity. Flag Format: ISFCR{...}
+
+Provided file(s):
+- e70fcda5-8666-4846-a056-d9f64e5cedb9.pcap

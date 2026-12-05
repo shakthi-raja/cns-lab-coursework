@@ -1,0 +1,7 @@
+Title: A Needle in a Haystack
+
+Description:
+A needle is lost in a bundle of hay. Do you dare to sift through till you find it? Eavesdrop on the gossiping duo for a hint. And if you need help in knowing where to start, do ask Julie Andrews!
+
+Provided file(s):
+- f564b035-4b35-4f5d-a73b-c8a98e9b1b9e.pcap

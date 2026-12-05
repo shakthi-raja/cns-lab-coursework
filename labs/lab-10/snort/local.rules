@@ -1,0 +1,54 @@
+# ---------------------------------------------------------------------------
+# Custom Snort rules for the MAVLink drone honeypot
+# Student: Shakthi Raja G P        SRN: PES1UG25CS843
+# File installed as /etc/snort/rules/local.rules
+#
+# HOME_NET is set to the honeypot address only (10.10.10.1/32), so every rule
+# below reads as "something outside, aimed at my decoy drone".
+# ---------------------------------------------------------------------------
+
+# --- Rule 1 ----------------------------------------------------------------
+# Liveness check. itype 8 is an ICMP echo request. Anyone mapping the network
+# pings first, so this is usually the earliest trace an attacker leaves.
+alert icmp $EXTERNAL_NET any -> $HOME_NET any (msg:"LAB-01 ICMP echo request to honeypot (host discovery)"; itype:8; classtype:attempted-recon; sid:1000001; rev:1;)
+
+# --- Rule 2 ----------------------------------------------------------------
+# TCP port scan. One SYN to one port is normal traffic, so matching a single
+# SYN would drown the console in false positives. detection_filter says: only
+# raise this once the same source has sent 15 SYNs inside 5 seconds, which is
+# the shape of an nmap sweep and not of a real client connecting.
+alert tcp $EXTERNAL_NET any -> $HOME_NET any (msg:"LAB-02 TCP SYN port scan against honeypot"; flags:S; detection_filter:track by_src, count 15, seconds 5; classtype:attempted-recon; sid:1000002; rev:1;)
+
+# --- Rule 3 ----------------------------------------------------------------
+# Any MAVLink 1 frame arriving on the telemetry port. Every MAVLink 1 frame
+# starts with the byte 0xFE, so content:"|FE|" with depth:1 means "the very
+# first byte of the UDP payload is 0xFE". depth:1 keeps the check cheap and
+# stops it matching an 0xFE that happens to appear later in the packet.
+alert udp $EXTERNAL_NET any -> $HOME_NET 14550 (msg:"LAB-03 MAVLink v1 frame sent to drone telemetry port 14550"; content:"|FE|"; depth:1; classtype:misc-activity; sid:1000003; rev:1;)
+
+# --- Rule 4 ----------------------------------------------------------------
+# Someone opening a TCP session to 5760, the serial-over-TCP port an autopilot
+# exposes. flags:S matches only the opening SYN, so one connection produces one
+# alert instead of one per packet in the session.
+alert tcp $EXTERNAL_NET any -> $HOME_NET 5760 (msg:"LAB-04 Connection attempt to MAVLink TCP port 5760"; flags:S; classtype:attempted-recon; sid:1000004; rev:1;)
+
+# --- Rule 5 ----------------------------------------------------------------
+# This one looks inside the payload, not just at the port. In a MAVLink 1 frame
+# the sixth byte is the message id. 0x15 is 21 decimal, PARAM_REQUEST_LIST,
+# which asks the autopilot to dump every tuning parameter it holds. A ground
+# station the operator owns already knows those values, so an unexpected
+# PARAM_REQUEST_LIST from outside is somebody enumerating the aircraft.
+# offset:5 skips the five header bytes, depth:1 checks exactly one byte there.
+alert udp $EXTERNAL_NET any -> $HOME_NET 14550 (msg:"LAB-05 MAVLink PARAM_REQUEST_LIST - autopilot parameter enumeration"; content:"|FE|"; depth:1; content:"|15|"; offset:5; depth:1; classtype:attempted-recon; sid:1000005; rev:1;)
+
+# --- Rule 6 ----------------------------------------------------------------
+# MAVLink 2 uses a different start byte, 0xFD. A rule written only for 0xFE
+# would miss a modern ground station completely, so both versions are covered.
+alert udp $EXTERNAL_NET any -> $HOME_NET 14550 (msg:"LAB-06 MAVLink v2 frame sent to drone telemetry port 14550"; content:"|FD|"; depth:1; classtype:misc-activity; sid:1000006; rev:1;)
+
+# --- Rule 7 ----------------------------------------------------------------
+# Traffic that reaches the MAVLink port but is not MAVLink at all. The two
+# negated content checks say "the first byte is neither 0xFE nor 0xFD". That is
+# what a UDP port scanner or a generic internet crawler sends, so this rule
+# separates a real protocol conversation from a machine poking at the port.
+alert udp $EXTERNAL_NET any -> $HOME_NET 14550 (msg:"LAB-07 Non-MAVLink payload sent to port 14550 (scanner probe)"; content:!"|FE|"; depth:1; content:!"|FD|"; depth:1; classtype:misc-activity; sid:1000007; rev:1;)

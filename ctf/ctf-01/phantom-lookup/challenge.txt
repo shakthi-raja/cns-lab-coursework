@@ -1,0 +1,8 @@
+Title: Phantom Lookup
+
+Description:
+A thousand messengers cry out to the open sky, each carrying the name of a place well known. But one among them speaks not to the sky, it whispers to a keeper hidden within the walls. The crowd is loud but the secret is silent. The exiled tool holds the tongue of the encoder. Without its voice, the whisper is noise. Without the whisper, the voice has nothing to say. Only together do they form a word worth hearing. The message was clothed for the journey. What it wore is not what it carried. The seal bears no crown of kings, only the mark of those who walked the quiet path. Claim it.
+
+Provided file(s):
+- 2dc0a27d-bfd6-4807-b865-976bea9b7b98.pcap
+- client.py

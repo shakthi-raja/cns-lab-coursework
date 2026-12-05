@@ -1,0 +1,7 @@
+Title: The Suspicious Connection
+
+Description:
+A university security team noticed unusual network activity from one of its internal computers, flagged outside teaching hours. No one has logged in to the machine to confirm what happened — participants are given only the network logs recorded that night and must work out which workstation was compromised, what it was doing, and what information left the network.
+
+Provided file(s):
+- a470f565-9fb7-4830-b3d7-558f3a320280.pcap

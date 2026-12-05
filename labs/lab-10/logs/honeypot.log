@@ -1,0 +1,112 @@
+2026-10-26 13:00:39.480 ==============================================================================
+2026-10-26 13:00:39.480 MAVLink honeypot starting | SRN PES1UG25CS843 | Shakthi Raja G P
+2026-10-26 13:00:39.480 decoy identity: ArduPilot quadrotor, system id 1, disarmed
+2026-10-26 13:00:39.480 ==============================================================================
+2026-10-26 13:00:39.480 [udp/14550] honeypot listening on 0.0.0.0:14550
+2026-10-26 13:00:39.480 [tcp/5760] honeypot listening on 0.0.0.0:5760
+2026-10-26 13:00:41.504 [udp/14550] 17 bytes from 10.10.10.1:41962 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 13:00:41.504 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.1:41962
+2026-10-26 13:01:24.757 [udp/14550] 17 bytes from 10.10.10.2:60860 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 13:01:24.758 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:60860
+2026-10-26 13:01:25.258 [udp/14550] 17 bytes from 10.10.10.2:60860 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=1 paylen=9 | hex=fe0901ffbe00000000000608000403a35f
+2026-10-26 13:01:25.259 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:60860
+2026-10-26 13:03:12.328 [udp/14550] 17 bytes from 10.10.10.2:44614 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 13:03:12.328 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:44614
+2026-10-26 13:03:12.435 [udp/14550] 10 bytes from 10.10.10.2:39694 | MAVLink v1 PARAM_REQUEST_LIST sysid=255 compid=190 seq=0 paylen=2 | hex=fe0200ffbe1501017937
+2026-10-26 13:03:12.435 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:39694
+2026-10-26 13:03:12.553 [udp/14550] 21 bytes from 10.10.10.2:49023 | MAVLink v2 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fd09000000ffbe0000000000000006080004033d48
+2026-10-26 13:03:12.553 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:49023
+2026-10-26 13:03:12.664 [udp/14550] 18 bytes from 10.10.10.2:46516 | non-MAVLink data, first bytes as text: GET / HTTP/1.0.... | hex=474554202f20485454502f312e300d0a0d0a
+2026-10-26 13:03:12.664 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:46516
+2026-10-26 13:03:12.778 [tcp/5760] connection opened from 10.10.10.2:45978
+2026-10-26 13:03:12.778 [tcp/5760] 17 bytes from 10.10.10.2:45978 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 13:03:12.778 [tcp/5760] connection closed from 10.10.10.2:45978
+2026-10-26 13:03:53.418 [udp/14550] 10 bytes from 10.10.10.2:55176 | MAVLink v1 PARAM_REQUEST_LIST sysid=255 compid=190 seq=0 paylen=2 | hex=fe0200ffbe1501017937
+2026-10-26 13:03:53.418 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:55176
+2026-10-26 13:03:53.538 [udp/14550] 21 bytes from 10.10.10.2:44304 | MAVLink v2 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fd09000000ffbe0000000000000006080004033d48
+2026-10-26 13:03:53.538 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:44304
+2026-10-26 13:03:53.647 [udp/14550] 18 bytes from 10.10.10.2:35426 | non-MAVLink data, first bytes as text: GET / HTTP/1.0.... | hex=474554202f20485454502f312e300d0a0d0a
+2026-10-26 13:03:53.647 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:35426
+2026-10-26 13:04:35.864 [udp/14550] 17 bytes from 10.10.10.2:38594 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 13:04:35.864 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:38594
+2026-10-26 13:04:35.907 [udp/14550] 10 bytes from 10.10.10.2:39715 | MAVLink v1 PARAM_REQUEST_LIST sysid=255 compid=190 seq=0 paylen=2 | hex=fe0200ffbe1501017937
+2026-10-26 13:04:35.907 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:39715
+2026-10-26 13:04:35.946 [udp/14550] 21 bytes from 10.10.10.2:47554 | MAVLink v2 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fd09000000ffbe0000000000000006080004033d48
+2026-10-26 13:04:35.946 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:47554
+2026-10-26 13:04:35.990 [udp/14550] 18 bytes from 10.10.10.2:41543 | non-MAVLink data, first bytes as text: GET / HTTP/1.0.... | hex=474554202f20485454502f312e300d0a0d0a
+2026-10-26 13:04:35.990 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:41543
+2026-10-26 13:04:36.030 [tcp/5760] connection opened from 10.10.10.2:45980
+2026-10-26 13:04:36.030 [tcp/5760] 17 bytes from 10.10.10.2:45980 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 13:04:36.030 [tcp/5760] connection closed from 10.10.10.2:45980
+2026-10-26 13:06:31.440 [udp/14550] 17 bytes from 10.10.10.2:33665 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 13:06:31.441 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:33665
+2026-10-26 13:15:00.991 [udp/14550] 10 bytes from 10.10.10.2:39399 | MAVLink v1 PARAM_REQUEST_LIST sysid=255 compid=190 seq=0 paylen=2 | hex=fe0200ffbe1501017937
+2026-10-26 13:15:00.991 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:39399
+2026-10-26 13:18:35.598 ==============================================================================
+2026-10-26 13:18:35.598 MAVLink honeypot starting | SRN PES1UG25CS843 | Shakthi Raja G P
+2026-10-26 13:18:35.598 decoy identity: ArduPilot quadrotor, system id 1, disarmed
+2026-10-26 13:18:35.598 ==============================================================================
+2026-10-26 13:18:35.598 [udp/14550] honeypot listening on 0.0.0.0:14550
+2026-10-26 13:18:35.598 [tcp/5760] honeypot listening on 0.0.0.0:5760
+2026-10-26 13:23:16.243 [udp/14550] 17 bytes from 10.10.10.2:59508 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 13:23:16.243 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:59508
+2026-10-26 13:23:16.743 [udp/14550] 17 bytes from 10.10.10.2:59508 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=1 paylen=9 | hex=fe0901ffbe00000000000608000403a35f
+2026-10-26 13:23:16.744 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:59508
+2026-10-26 13:23:54.842 [tcp/5760] connection opened from 10.10.10.2:46078
+2026-10-26 13:23:54.842 [tcp/5760] 17 bytes from 10.10.10.2:46078 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 13:23:55.342 [tcp/5760] 17 bytes from 10.10.10.2:46078 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=1 paylen=9 | hex=fe0901ffbe00000000000608000403a35f
+2026-10-26 13:23:56.344 [tcp/5760] connection closed from 10.10.10.2:46078
+2026-10-26 13:24:35.344 [udp/14550] 10 bytes from 10.10.10.2:36855 | MAVLink v1 PARAM_REQUEST_LIST sysid=255 compid=190 seq=0 paylen=2 | hex=fe0200ffbe1501017937
+2026-10-26 13:24:35.344 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:36855
+2026-10-26 13:25:13.830 [udp/14550] 21 bytes from 10.10.10.2:39883 | MAVLink v2 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fd09000000ffbe0000000000000006080004033d48
+2026-10-26 13:25:13.830 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:39883
+2026-10-26 13:25:52.333 [udp/14550] 18 bytes from 10.10.10.2:36586 | non-MAVLink data, first bytes as text: GET / HTTP/1.0.... | hex=474554202f20485454502f312e300d0a0d0a
+2026-10-26 13:25:52.333 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:36586
+2026-10-26 13:29:47.887 ==============================================================================
+2026-10-26 13:29:47.887 MAVLink honeypot starting | SRN PES1UG25CS843 | Shakthi Raja G P
+2026-10-26 13:29:47.887 decoy identity: ArduPilot quadrotor, system id 1, disarmed
+2026-10-26 13:29:47.887 ==============================================================================
+2026-10-26 13:29:47.887 [udp/14550] honeypot listening on 0.0.0.0:14550
+2026-10-26 13:29:47.887 [tcp/5760] honeypot listening on 0.0.0.0:5760
+2026-10-26 13:34:26.651 [udp/14550] 17 bytes from 10.10.10.2:37298 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 13:34:26.652 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:37298
+2026-10-26 13:34:27.152 [udp/14550] 17 bytes from 10.10.10.2:37298 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=1 paylen=9 | hex=fe0901ffbe00000000000608000403a35f
+2026-10-26 13:34:27.152 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:37298
+2026-10-26 13:36:09.972 [tcp/5760] connection opened from 10.10.10.2:46120
+2026-10-26 13:36:09.972 [tcp/5760] 17 bytes from 10.10.10.2:46120 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 13:36:10.472 [tcp/5760] 17 bytes from 10.10.10.2:46120 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=1 paylen=9 | hex=fe0901ffbe00000000000608000403a35f
+2026-10-26 13:36:11.473 [tcp/5760] connection closed from 10.10.10.2:46120
+2026-10-26 13:38:18.577 [udp/14550] 10 bytes from 10.10.10.2:50932 | MAVLink v1 PARAM_REQUEST_LIST sysid=255 compid=190 seq=0 paylen=2 | hex=fe0200ffbe1501017937
+2026-10-26 13:38:18.577 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:50932
+2026-10-26 13:40:25.267 [udp/14550] 21 bytes from 10.10.10.2:51773 | MAVLink v2 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fd09000000ffbe0000000000000006080004033d48
+2026-10-26 13:40:25.267 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:51773
+2026-10-26 13:42:32.235 [udp/14550] 18 bytes from 10.10.10.2:47131 | non-MAVLink data, first bytes as text: GET / HTTP/1.0.... | hex=474554202f20485454502f312e300d0a0d0a
+2026-10-26 13:42:32.235 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:47131
+2026-10-26 13:48:44.798 [udp/14550] 10 bytes from 10.10.10.2:52771 | MAVLink v1 PARAM_REQUEST_LIST sysid=255 compid=190 seq=0 paylen=2 | hex=fe0200ffbe1501017937
+2026-10-26 13:48:44.798 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:52771
+2026-10-26 13:48:44.840 [udp/14550] 18 bytes from 10.10.10.2:35858 | non-MAVLink data, first bytes as text: GET / HTTP/1.0.... | hex=474554202f20485454502f312e300d0a0d0a
+2026-10-26 13:48:44.840 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:35858
+2026-10-26 13:51:56.094 [udp/14550] 17 bytes from 10.10.10.2:49116 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 13:51:56.094 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:49116
+2026-10-26 13:51:56.594 [udp/14550] 17 bytes from 10.10.10.2:49116 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=1 paylen=9 | hex=fe0901ffbe00000000000608000403a35f
+2026-10-26 13:51:56.595 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:49116
+2026-10-26 13:52:13.831 [tcp/5760] connection opened from 10.10.10.2:46160
+2026-10-26 13:52:13.831 [tcp/5760] 17 bytes from 10.10.10.2:46160 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 13:52:14.331 [tcp/5760] 17 bytes from 10.10.10.2:46160 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=1 paylen=9 | hex=fe0901ffbe00000000000608000403a35f
+2026-10-26 13:52:15.333 [tcp/5760] connection closed from 10.10.10.2:46160
+2026-10-26 13:52:33.463 [udp/14550] 10 bytes from 10.10.10.2:37325 | MAVLink v1 PARAM_REQUEST_LIST sysid=255 compid=190 seq=0 paylen=2 | hex=fe0200ffbe1501017937
+2026-10-26 13:52:33.463 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:37325
+2026-10-26 13:52:51.073 [udp/14550] 21 bytes from 10.10.10.2:58667 | MAVLink v2 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fd09000000ffbe0000000000000006080004033d48
+2026-10-26 13:52:51.073 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:58667
+2026-10-26 13:53:08.684 [udp/14550] 18 bytes from 10.10.10.2:58637 | non-MAVLink data, first bytes as text: GET / HTTP/1.0.... | hex=474554202f20485454502f312e300d0a0d0a
+2026-10-26 13:53:08.684 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:58637
+2026-10-26 13:55:27.060 [udp/14550] 17 bytes from 10.10.10.2:43872 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 13:55:27.061 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:43872
+2026-10-26 13:55:42.891 [udp/14550] 17 bytes from 10.10.10.2:52533 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 13:55:42.891 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:52533
+2026-10-26 13:57:07.208 [udp/14550] 0 bytes from 10.10.10.2:39091 | non-MAVLink (too short, 0 bytes) | hex=
+2026-10-26 13:57:07.208 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:39091
+2026-10-26 14:02:06.808 [udp/14550] 17 bytes from 10.10.10.2:44840 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 14:02:06.808 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:44840
+2026-10-26 14:02:23.615 [udp/14550] 17 bytes from 10.10.10.2:51198 | MAVLink v1 HEARTBEAT sysid=255 compid=190 seq=0 paylen=9 | hex=fe0900ffbe000000000006080004034921
+2026-10-26 14:02:23.615 [udp/14550] sent HEARTBEAT decoy reply to 10.10.10.2:51198
